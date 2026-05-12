@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Акт проверки автокрана | Скачать PDF</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e9f0f5 0%, #d4e0ec 100%);
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 1.5rem;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 2rem;
+            box-shadow: 0 25px 40px -12px rgba(0, 0, 0, 0.2);
+            padding: 3rem 2rem;
+            text-align: center;
+            max-width: 500px;
+            width: 100%;
+            transition: all 0.2s;
+            border: 1px solid rgba(0, 100, 150, 0.2);
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: #0b3b5f;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            color: #2c5a7a;
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+            line-height: 1.4;
+        }
+
+        .btn-pdf {
+            background: #1f6392;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 3rem;
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: white;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            box-shadow: 0 5px 12px rgba(20, 80, 120, 0.3);
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-family: inherit;
+            text-decoration: none;
+            border: 1px solid #7fc1f0;
+        }
+
+        .btn-pdf:hover {
+            background: #0e4a70;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 20px -8px #0e4a7040;
+        }
+
+        .btn-pdf:active {
+            transform: translateY(1px);
+        }
+
+        footer {
+            margin-top: 2rem;
+            font-size: 0.7rem;
+            color: #5e7a93;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h2>📋 Акт проверки автокрана</h2>
+    <p>
+        Официальный документ с результатами внеплановой проверки.<br>
+        Нажмите кнопку, чтобы скачать PDF.
+    </p>
+    <!-- Ссылка на готовый файл Aktproverki.pdf, лежащий в той же директории на хабе -->
+    <a href="Aktproverki.pdf" class="btn-pdf" download id="downloadBtn">
+        📄 Скачать акт проверки
+    </a>
+</div>
+<footer>
+    Документ сформирован по результатам проверки опасного производственного объекта
+</footer>
+
+<script>
+    // Простое событие для аналитики или дополнительной обработки (опционально)
+    const btn = document.getElementById('downloadBtn');
+    if (btn) {
+        btn.addEventListener('click', () => {
+            // Никакой генерации — только скачивание существующего файла
+            console.log('Скачивание: Aktproverki.pdf');
+        });
+    }
+</script>
+</body>
+</html>
